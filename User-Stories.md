@@ -42,7 +42,7 @@
 ### Create CapStone
 
 * As a logged in user, I want to be able to create new capstones.
-  * When I'm on the `/users/userId` page:
+  * When I'm on the `/capstones/new` page:
     * I can fill out a form with the information to submit my capstone such as its name, capstone's logo/image, URL, github repo, what app I am cloning and the description
 
 ### Viewing CapStones
@@ -58,14 +58,14 @@
 ### Updating CapStones
 
 * As a logged in user, I want to be able to edit my capstones by clicking an Edit button associated with the capstone 
-  * When I'm on `/user/capstones/:capstonesId`:
+  * When I'm on `/capstones/:capstonesId`:
     * I can click "Edit" to make permanent changes to the capstones I have posted.
       * So that I can fix any errors I make in my capstones listing or update any screenshot images of the site.
 
 ### Deleting CapStones
 
 * As a logged in user, I want to be able to delete my CapStone by clicking a Delete button associated with the CapStone 
-  * When I'm on `/user/capstones/:capstonesId`:
+  * When I'm on `/capstones/:capstonesId`:
     * I can click "Delete" to permanently delete a capstone I have posted.
       * So that when I realize I shouldn't have publicly announced/released my capstone I can remove it
 
@@ -74,24 +74,24 @@
 ### Create Reviews
 
 * As a logged in user, I want to be able to post new Reviews.
-  * When I'm on the `/capstones/:capstoneId` page I should be able to click a new Review button that pops up a modal that includes a form to put my review:
+  * When I'm on the `/capstones/:capstonesId` page I should be able to click a new Review button that pops up a modal that includes a form to put my review:
     * I can fill out a form with the information to create a new review such as the number of stars and a description of the review
 
 ### Viewing Reviews
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of all the reviews a restaurant has 
-  * When I'm on the `/capstones/:capstoneId` page:
+  * When I'm on the `/capstones/:capstonesId` page:
     * I should be able to see all the reviews for a given capstone, including their description and rating, and who it was made by
 
 ### Updating Reviews
 
 * As a logged in user, I want to be able to edit my Reviews by clicking an Edit button associated with the capstone
-  * When I'm on the `/capstones/:capstoneId` my review should have an edit button that pops up a modal that includes a form that is prepopulated with the current information to be edited:
+  * When I'm on the `/capstones/:capstonesId` my review should have an edit button that pops up a modal that includes a form that is prepopulated with the current information to be edited:
     * I can click "Edit" to make permanent changes to Reviews I have posted.
       * So that I can fix any errors I make in my Review.
 
 ### Deleting Reviews
 
 * As a logged in user, I want to be able to delete my Reviews by clicking a Delete button associated with the capstone
-  * When I'm on the `/capstones/:capstoneId` my review should have an delete button that pops up a modal that includes a confirmation to make sure the user really wants to delete their review:
+  * When I'm on the `/capstones/:capstonesId` my review should have an delete button that pops up a modal that includes a confirmation to make sure the user really wants to delete their review:
     * I can click "Delete" to permanently delete a Review I have posted.
