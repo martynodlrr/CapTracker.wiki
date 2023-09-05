@@ -10,19 +10,12 @@ store = {
       capstoneData,
     }
   },
-  //  Reviews: {
-  //      [reviewId]: {
-  //        reviewData,
-  //        User: {
-  //          userData
-  //        }
-  //    },
-  //  },
-  //  shoppingCart: {
-  //    items: {
-  //      [itemId]: {
-  //        itemData
-  //      }
-  //    },
-  //  },
+  reviews: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData
+        }
+    },
+  },
 };
