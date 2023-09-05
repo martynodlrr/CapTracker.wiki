@@ -74,8 +74,8 @@
 ### Create Reviews
 
 * As a logged in user, I want to be able to post new Reviews.
-  * When I'm on the `/capstones/:capstonesId` page I should be able to click a new Review button that pops up a modal that includes a form to put my review:
-    * I can fill out a form with the information to create a new review such as the number of stars and a description of the review
+  * When I click on the URL for accessing the user's site, I should be prompted with if I want to leave a review:
+    * I can fill out a form with the information to create a new review such as a description of the review
 
 ### Viewing Reviews
 
