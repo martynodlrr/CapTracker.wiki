@@ -76,6 +76,7 @@
 * As a logged in user, I want to be able to post new Reviews.
   * When I click on the URL for accessing the user's site, I should be prompted with if I want to leave a review:
     * I can fill out a form with the information to create a new review such as a description of the review
+  * I also have an option to leave a review from clicking the 3 icons of the post in the upper right hand corner if I don't want to click the URL for security reasons
 
 ### Viewing Reviews
 
