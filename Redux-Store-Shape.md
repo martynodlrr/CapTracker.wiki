@@ -6,23 +6,23 @@ store = {
     }
   },
   capstones: {
-      [capstoneId]: {
-        capstoneData,
+    [capstoneId]: {
+      capstoneData,
     }
   },
-//  Reviews: {
-//      [reviewId]: {
-//        reviewData,
-//        User: {
-//          userData
-//        }
-//    },
-//  },
-//  shoppingCart: {
-//    items: {
-//      [itemId]: {
-//        itemData
-//      }
-//    },
-//  },
+  //  Reviews: {
+  //      [reviewId]: {
+  //        reviewData,
+  //        User: {
+  //          userData
+  //        }
+  //    },
+  //  },
+  //  shoppingCart: {
+  //    items: {
+  //      [itemId]: {
+  //        itemData
+  //      }
+  //    },
+  //  },
 };
