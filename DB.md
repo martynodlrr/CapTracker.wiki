@@ -1,1 +1,1 @@
-![DB screenshot](https://ubereats-clone.s3.amazonaws.com/c005c0e421534ae4816439f1cc3302e5.png)
+![DB screenshot](https://ubereats-clone.s3.amazonaws.com/991c45d92a8b4d86a64c65046b79e7ad.png)
