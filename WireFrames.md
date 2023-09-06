@@ -7,7 +7,8 @@
 
 
 # Review Confirmation
-  * Once a user clicks on the site to check it out, they are prompted with leaving a review
+  ## Once a user clicks on the site to check it out, they are prompted with leaving a review
+
 ![Wire Frame for leave a review confirmation](https://ubereats-clone.s3.amazonaws.com/7c73b7faca6a4a6da2a219413353ec24.png)
 
 
