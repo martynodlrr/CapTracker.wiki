@@ -1,1 +1,2 @@
-Welcome to CapTracker's Wiki! Here you can find information on the Redux Store Shape, User Stories, Wire Frames and a screenshot of the SHCEMA build
+Welcome to CapTracker's Wiki! Here you can find information on the Redux Store Shape, User Stories, Wire Frames and a screenshot of the SHCEMA build.
+All of these are from when I started brainstorming ideas and left unchanged so you can see how much has changed since development
